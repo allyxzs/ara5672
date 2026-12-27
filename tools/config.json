@@ -1,0 +1,33 @@
+{
+ "n": 5672,
+ "name": "Child Safety at Home Chronicler",
+ "function": "child safety at home chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#6930c3",
+ "layout": "cross",
+ "port": 56720,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Safety events to record (child safety checks at home)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#6930c3\" stroke-width=\"6\"/><path d=\"M28 102 q0-34 32-34 q32 0 32 34 M44 88 h32\" fill=\"none\" stroke=\"#6930c3\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
